@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://github.com/xmesmart.png" width="130" alt="XmeSmart Technologies">
+<img src="./banner.png" width="100%" alt="XmeSmart Technologies">
 
 # XmeSmart Technologies
 
