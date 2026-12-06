@@ -1,0 +1,9 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: XmeSmart Technologies
+    url: https://xmesmart.com
+    about: Visit our official website for product information and contact details.
+  - name: Security vulnerability reporting
+    url: https://github.com/xmesmart/.github/blob/main/SECURITY.md
+    about: Follow our security policy to report vulnerabilities privately.
