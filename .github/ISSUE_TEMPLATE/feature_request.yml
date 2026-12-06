@@ -1,0 +1,48 @@
+
+name: Feature request
+description: Suggest a new feature or improvement.
+title: "[FEATURE] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Functional requirements
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested priority
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative solutions
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
