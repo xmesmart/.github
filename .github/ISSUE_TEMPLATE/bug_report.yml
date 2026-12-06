@@ -1,0 +1,58 @@
+
+name: Bug report
+description: Report a software issue or unexpected behavior.
+title: "[BUG] "
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: Describe the issue clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Application version
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: OS, browser, PHP version, device
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and screenshots
+      description: Remove credentials and personal information before submitting.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included credentials or sensitive information.
+          required: true
