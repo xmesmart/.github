@@ -1,127 +1,104 @@
-
 <div align="center">
-
-<img src="./banner.png" width="100%" alt="XmeSmart Technologies">
-
-# XmeSmart Technologies
-
-### Innovation · Technology · Digital Solutions
-
-**Building the next generation of digital experiences.**
-
-[![Website](https://img.shields.io/badge/Website-xmesmart.com-007BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xmesmart.com)
-[![Email](https://img.shields.io/badge/Contact-Email-00BFFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@xmesmart.com)
-[![GitHub](https://img.shields.io/badge/GitHub-XmeSmart-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xmesmart)
-
-![Portugal](https://img.shields.io/badge/Based_in-Portugal-006600?style=flat-square)
-![Development](https://img.shields.io/badge/Development-Active-00C853?style=flat-square)
-
+  <img src="./banner.png" alt="XmeSmart Technologies" width="100%" />
+  <h1>XmeSmart Technologies</h1>
+  <h3>Engineering Digital Solutions</h3>
+  <p>Independent software development &middot; Digital products &middot; Technology innovation</p>
+  <p>
+    <a href="https://xmesmart.com"><img src="https://img.shields.io/badge/Website-xmesmart.com-0878D1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official website" /></a>
+    <a href="mailto:info@xmesmart.com"><img src="https://img.shields.io/badge/Contact-Email-0878D1?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact by email" /></a>
+    <a href="https://github.com/xmesmart"><img src="https://img.shields.io/badge/GitHub-XmeSmart-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub organization" /></a>
+  </p>
+  <p><strong>Based in Portugal</strong></p>
 </div>
 
 ---
 
-## About Us
+## About XmeSmart
 
-**XmeSmart Technologies** is an independent Portuguese technology brand focused on developing modern software, intelligent applications and integrated digital solutions.
+**XmeSmart Technologies** is an independent Portuguese technology brand focused on the design and development of software products, digital platforms and integrated systems.
 
-We design and develop digital products that combine performance, security, usability and modern technology.
+From web and mobile applications to multimedia platforms and business management systems, our approach brings together thoughtful user experiences, modular architecture and responsible engineering.
 
-Our ecosystem spans multimedia applications, business management platforms, web services, automation and cross-platform software development.
+**Our mission:** to make technology more useful, accessible and reliable through practical digital solutions.
 
-## Our Mission
+## Products & technology ecosystem
 
-To create innovative, reliable and accessible digital solutions that simplify technology and improve the digital experience for individuals, businesses and organizations.
+| Product | Focus | Description |
+| :--- | :--- | :--- |
+| **XmeClub** | Sports & business management | Digital club management, memberships, digital membership cards, e-commerce and financial operations. |
+| **Xme OTT** | Multimedia | Cross-platform media playback and independent content-provider integration. |
+| **Xme STB** | Smart TV | Smart TV applications and multimedia experiences. |
+| **XmeSmart PHP Framework** | Developer infrastructure | An internal, reusable PHP foundation for modular applications, authentication, REST APIs and shared development practices. |
 
-## Our Ecosystem
+Our products and internal tools are maintained independently within the XmeSmart ecosystem. Features and availability vary by product and platform; some projects remain under active development.
 
-| Product | Description |
+## Engineering capabilities
+
+| Area | Capabilities |
 | :--- | :--- |
-| **XmeSmart** | Smart applications and multimedia technology ecosystem. |
-| **Xme OTT** | Multimedia player designed for modern streaming experiences. |
-| **XmeClub** | Digital sports club management, memberships, online commerce and digital services. |
+| **Software engineering** | Full-stack development, modular applications, REST APIs and integrations |
+| **Digital platforms** | Web applications, mobile apps, Smart TV solutions and PWA development |
+| **Business systems** | CRM, CMS, membership management, billing and digital commerce |
+| **Multimedia** | Media playback, streaming interfaces and content-provider integrations |
+| **Data & infrastructure** | Database architecture, Linux servers, caching, automation and DevOps |
+| **Innovation** | AI-assisted development, experimentation and continuous improvement |
 
-## Areas of Expertise
+## Technology stack
 
-- Full-Stack Software Development
-- Web Applications & Platforms
-- Mobile Application Development
-- Smart TV Applications
-- Multimedia & Streaming Technologies
-- Business Management Systems
-- CRM, CMS & Billing Solutions
-- API Development & Integrations
-- Database Architecture
-- Infrastructure & Automation
-- Digital Commerce
-- Artificial Intelligence & Innovation
+The technologies below represent the ecosystem as a whole; individual products use the tools appropriate to their requirements.
 
----
+| Layer | Technologies |
+| :--- | :--- |
+| Languages | PHP, JavaScript, TypeScript, HTML5, CSS3 |
+| Frontend | React, Vite, Progressive Web Apps |
+| Mobile & TV | React Native, Android, iOS, Samsung Tizen, LG webOS |
+| Backend | Native PHP, Node.js, REST APIs, Composer |
+| Data | MySQL, MariaDB, Redis, SQLite |
+| Infrastructure | Linux, Ubuntu, Docker, Nginx, Cloudflare |
+| Engineering tools | Git, GitHub Actions, Dependabot, PHPUnit |
 
-## Technology Stack
+<div align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</div>
 
-### Languages
+## How we build
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+| Principle | Approach |
+| :--- | :--- |
+| Security by design | Consider authentication, authorization, privacy and data protection throughout development. |
+| Maintainability | Favor clear architecture, reusable components and documented decisions. |
+| Quality assurance | Use automated checks, regression tests and code review workflows where configured. |
+| Version control | Track changes through dedicated branches, pull requests and versioned baselines. |
+| Responsible delivery | Separate development, testing and production; validate changes before deployment. |
+| Continuous improvement | Review dependencies, address technical debt and refine products over time. |
 
-### Frameworks & Applications
+## Security & intellectual property
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+We aim to protect user data, intellectual property and the integrity of our systems through responsible development practices.
 
-### Databases
+Commercial products and internal tools may be maintained in private repositories. Public visibility of this organization does not imply that all products are open source.
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+For responsible disclosure, consult the relevant repository security policy where available. Do not publish sensitive information or exploit details in public issues.
 
-### Infrastructure & DevOps
+## Founder & development
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
----
-
-## Our Development Philosophy
-
-- Security by design
-- Privacy and data protection
-- Performance and reliability
-- Modern and scalable architecture
-- Accessible and responsive interfaces
-- Continuous improvement
-- Responsible innovation
-
-## Security & Privacy
-
-We are committed to developing software with security, privacy and responsible data management in mind.
-
-Our commercial products and internal systems may be maintained in private repositories to protect intellectual property and operational security.
-
-## Founder & Development
-
-**Bernardino Oliveira**
-
+**Bernardino Oliveira**  
 Founder & Full-Stack Developer
 
-[GitHub Profile](https://github.com/lusocodeworks)
+[Developer profile on GitHub](https://github.com/lusocodeworks)
 
-## Contact
+## Get in touch
+
+For general enquiries, product information and collaboration opportunities:
 
 | Channel | Address |
 | :--- | :--- |
-| Website | [xmesmart.com](https://xmesmart.com) |
+| Official website | [xmesmart.com](https://xmesmart.com) |
 | Email | [info@xmesmart.com](mailto:info@xmesmart.com) |
 | GitHub | [github.com/xmesmart](https://github.com/xmesmart) |
 | Location | Portugal |
@@ -129,13 +106,8 @@ Founder & Full-Stack Developer
 ---
 
 <div align="center">
-
-### XmeSmart Technologies
-
-**Developing Today. Innovating Tomorrow.**
-
-Copyright © 2026 XmeSmart Technologies.
-
-All rights reserved.
-
+  <h3>XmeSmart Technologies</h3>
+  <p><strong>Developing Today. Innovating Tomorrow.</strong></p>
+  <p>Copyright &copy; 2026 XmeSmart Technologies.</p>
+  <p>All rights reserved.</p>
 </div>
